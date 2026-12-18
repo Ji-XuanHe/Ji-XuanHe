@@ -29,9 +29,9 @@ A toolkit for drafting papers, comparing reviews, and preparing rebuttals with C
 
 ## Selected papers
 
-- **[OmniHSR](https://arxiv.org/abs/2609.39926)** increases the resolution of hyperspectral images from sensors the model never saw during training.
+- **[OmniHSR](https://arxiv.org/abs/2609.39926)** increases the resolution of hyperspectral images from sensors unseen during training. **ICLR&nbsp;2027**
+- **[SR²-Net](https://arxiv.org/abs/2601.21338)** corrects spectral errors in images produced by existing super-resolution models. **ICLR&nbsp;2027**
 - **[DTP](https://arxiv.org/abs/2603.27301)** restores brightness and fine detail separately in low-light images. **ICME&nbsp;2026** · [Code](https://github.com/Ji-XuanHe/DTP-ICME2026)
-- **[SR²-Net](https://arxiv.org/abs/2601.21338)** corrects spectral errors in images produced by existing super-resolution models.
 
 ## Education & honors
 
